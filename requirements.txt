@@ -1,0 +1,17 @@
+# Tested with Python 3.10.
+# Install PyTorch first, so that the CUDA build is not replaced by a CPU build from PyPI:
+#   pip install torch==2.7.1+cu118 --index-url https://download.pytorch.org/whl/cu118
+#   pip install -r requirements.txt
+
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==25.0.1
+zstandard
+
+shapely==2.1.2
+pyproj==3.7.1
+pyogrio==0.13.0
+scipy==1.15.3
+osmium==4.3.2
+
+matplotlib==3.10.9
